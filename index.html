@@ -10,6 +10,7 @@
 <body>
 
     <header>
+        <!--1. Navigation Bar -->
         <nav> 
             <div class="nav-container">
                 <div class="logo">Taufik Ramadhan</div>
@@ -20,7 +21,7 @@
                         <li><a href="#skills">Skills</a></li>
                         <li><a href="#projects">Projects</a></li>
                         <li><a href="#experience">Experience</a></li>
-                        <li><a href="#certivicates">Certificates</a></li>
+                        <li><a href="#certificates">Certificates</a></li>
                         <li><a href="#contact">Contact</a></li>
                     </ul>
                 </div>
@@ -29,22 +30,33 @@
     </header>
     
     <main>
+        <!--2. Home Section -->
         <section id="home">
             <h1>Taufik Ramadhan</h1>
             <p>Mahasiswa Teknik Informatika</p>
-            <img src="img/profil.jpg" alt="Foto profil saya">
+            <div class="profile-img">
+                <img src="img/profil.jpg" alt="Foto profil saya">
+            </div>
             <p>Selamat datang di website portofolio saya</p>
         </section>
 
+        <!--3. About Me Section -->
         <section id="aboutme">
             <h2>About Me</h2>
-            <p>Saya adalah mahasiswa Teknik Informatika yang sedang mempelajari HTML dan CSS. Saya ingin terus mengembangkan kemampuan di bidang teknologi web.</p>
-            <p>Saya memiliki minat pada teknologi komputer dan saya ingin mempelajarinya lebih dalam.</p>
+            <div class="aboutme-content">
+                <p>Saya adalah mahasiswa Teknik Informatika yang sedang mempelajari HTML dan CSS. Saya ingin terus mengembangkan kemampuan di bidang teknologi web.</p>
+                <p>Saya memiliki minat pada teknologi komputer dan saya ingin mempelajarinya lebih dalam.</p>
+            </div>
         </section>
 
+        <!--4. Skills Section -->
         <section id="skills">
             <h2>Skills</h2>
-            <ul>
+            <div class="skills-content">
+                <p>Saya memiliki beberapa keterampilan yang saya pelajari selama kuliah dan praktik kerja lapangan (PKL).</p>
+            </div>
+           <div class="skills-list">
+             <ul>
                 <li>HTML</li>
                 <li>CSS</li>
                 <li>Hardware</li>
@@ -52,27 +64,52 @@
                 <li>VirtualBOX</li>
                 <li>MikroTik</li>
                 <li>DHCP</li>
-            </ul>
+             </ul>
+           </div>
         </section>
 
+        <!--5. Projects Section -->
         <section id="projects">
             <h2>Projects</h2>
-            <h3>Website Profil Pribadi Wordpress</h3>
-            <img src="img/projects-1.jpg" alt="Membuat Profil Pribadi WordPress">
-             <p> Profil pribadi yang dibuat menggunakan Wordpress untuk memperkenalkan diri dan latar belakang pendidikan.</p>
-             <a href="https://taufik723.wordpress.com/">Lihat Website</a>
 
-             <h3>WPU StreamFest 2026</h3>
-             <img src="img/projects-2.png" alt="WPU StreamFest 2026">
+            <!--1. Membuat Website Profil Pribadi Wordpress-->
+            <div class="profil-img">
+                <img src="img/projects-1.jpg" alt="Membuat Profil Pribadi WordPress">
+            </div>
+            <div class="projects-content">
+                <h3>Website Profil Pribadi Wordpress</h3>
+                <p> Profil pribadi yang dibuat menggunakan Wordpress untuk memperkenalkan diri dan latar belakang pendidikan.</p>
+            </div>
+            <div class="links-projects">
+                <a href="https://taufik723.wordpress.com/" class="btn-demo" target="_blank">Lihat Project</a>
+            </div>
+                
+             <!--2. Membuat Website Festival Musik WPU StreamFest 2026-->
+             <div class="profil-img">
+                <img src="img/projects-2.png" alt="WPU StreamFest 2026">
+             </div>
+             <div class="projects-content">
+                <h3>WPU StreamFest 2026</h3>
              <p>Website festival musik yang menampilkan informasi acara, jadwal kegiatan, lineup artist, tiket, dan galeri festival.</p>
-             <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/07-studi-kasus-1">Lihat Website</a>
+             </div>
+             <div class="links-projects">
+                <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/07-studi-kasus-1" class="btn-demo" target="_blank">Lihat Website</a>
+             </div>
 
-             <h3>Website Profil Musisi Hindia</h3>
-             <img src="img/projects-3.png" alt="Website Profil Musisi Hindia">
-             <p>Website profil musisi Hindia yang menampilkan informasi tentang musisi, foto profil, dan genre musik.</p>
-             <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/12-studi-kasus-2">Lihat Website</a>
+             <!--3. Membuat Website Profil Musisi Hindia-->
+             <div class="profil-img">
+                <img src="img/projects-3.png" alt="Website Profil Musisi Hindia">
+             </div>
+             <div class="projects-content">
+                <h3>Website Profil Musisi Hindia</h3>
+                <p>Website profil musisi Hindia yang menampilkan informasi tentang musisi, foto profil, dan genre musik.</p>
+             </div>
+             <div class="links-projets">
+                <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/12-studi-kasus-2" class="btn-demo" target="_blank">Lihat Website</a>
+             </div>
         </section>
 
+        <!--6. Experience Section -->
         <section id="experience">
             <h2>Experience</h2>
             <h3>OSIS</h3>
@@ -101,6 +138,7 @@
                 <label for="nama">Nama<input id="nama" type="text" required autocomplete="nama"></label>
                 <label for="email">Email<input id="email" type="email" required autocomplete="email"></label>
                 <label>Pesan<textarea name="pesan" id="pesan" required></textarea></label>
+                <button type="submit" class="btn">Kirim</button>
             </form>
         </section>
     </main>
