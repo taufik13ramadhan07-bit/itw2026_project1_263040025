@@ -14,7 +14,16 @@ body {
     color: var(--text-color);
     margin: 0;
     line-height: 1.6;
+    width: 100%;
 }
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: var(--text-color);
+}
+
 .nav-container {
     display: flex;
     justify-content: space-between;
@@ -25,12 +34,17 @@ body {
 .logo {
     font-weight: bold;
     font-size: 24px;
+    color: var(--white-color);
 }
 
 .menu ul {
    display: flex;
    gap: 24px;
    list-style: none;
+}
+
+.menu ul li a {
+    color: var(--white-color);
 }
 
 .profile-img img {
@@ -135,4 +149,110 @@ body {
     background-color: var(--white-color);
     text-decoration: none;
     border-radius: 5px;
+}
+
+#experience {
+    padding: 50px 20px;
+    text-align: center;
+    background-color: var(--background-color);
+}
+
+.experience-card {
+    background-color: var(--white-color);
+    padding: 20px;
+    width: 800px;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.experience-header {
+    margin-bottom: 10px;
+}
+
+.experience-date {
+    margin-bottom: 15px;
+}
+
+.experience-desc {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.experience-skills {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill {
+    background-color: var(--white-color);
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+}
+
+.foto-sertifikat img {
+    width: 100%;
+    max-width: 300px;
+    height: 200px;
+    object-fit: contain;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+.certificates-content {
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+#contact {
+    padding: 50px 20px;
+}
+
+#contact form {
+    max-width: 600px;
+    margin:0 auto
+}
+
+#contact input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+}
+
+#contact textarea {
+    width: 100%;
+    padding: 12px;
+    min-height: 120px;
+    resize: vertical;
+}
+
+#contact button {
+    padding: 12px 25px;
+    background-color: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#contact button:hover {
+    background-color: #1d4ed8;
+    transition: 0.3s;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: var(--text-color);
+    color: var(--white-color);
+}
+
+.footer-content {
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
 }
