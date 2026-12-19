@@ -2,7 +2,7 @@
 :root {
     --primary-color:#2563eb;
     --background-color:#f8fafc;
-    --text-color:#1e293b;
+    --text-color:#1e3a8a;
     --white-color:#ffffff;
     --secondary-color:#dbeafe;
     --font-main:'Arial', sans-serif;
@@ -46,21 +46,17 @@ header {
 
 .menu ul li a {
     color: var(--white-color);
-}
-
-.profile-img img {
-    width: 200px;
-    margin-left: 20px;
+    text-decoration: none;
 }
 
 /* Home */
 #home {
     text-align: center;
-    padding: 60px 20px;
+    padding: 80px 80px;
 }
 
 #home h1 {
-    font-size: 36px;
+    font-size: 40px;
     margin-bottom: 10px;
 }
 
@@ -68,15 +64,34 @@ header {
     font-size: 18px;
 }
 
+.home-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.home-text {
+    text-align: left;
+}
+
+.profile-img img {
+    width: 280px;
+    margin-left: auto;
+    border-radius: 12px;
+}
+
 /* About Me */
 #aboutme {
     text-align: center;
-    padding: 40px 20px;
+    padding: 60px 20px;
     background-color: var(--background-color);
 }
 
 #aboutme h2 {
-    font-size: 15px;
+    font-size: 28px;
     margin-bottom: 10px;
     color: var(--text-color);
 }
@@ -85,7 +100,7 @@ header {
     max-width: 800px;
     margin: 0 auto;
     line-height: 1.8;
-    text-align: justify;
+    text-align: left;
 }
 
 /* Skills */
@@ -98,7 +113,7 @@ header {
 #skills h2 {
     font-size: 28px;
     margin-bottom: 20px;
-    color: var(--primary-color);
+    color: var(--text-color);
 }
 
 .skills-content {
@@ -117,6 +132,12 @@ header {
     padding: 0;
 }
 
+.skills-list ul li {
+    padding: 8px 16px;
+    background-color: var(--white-color);
+    border-radius: 20px;
+}
+
 /* Projects */
 #projects {
     padding: 50px 20px;
@@ -133,10 +154,10 @@ header {
 
 .project-card {
     background-color: var(--white-color);
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 500px;
-    border-radius: 10px;
+    padding: 24px;
+    margin: auto;
+    max-width: 1100px;
+    border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
 }
 
@@ -158,9 +179,14 @@ header {
 .btn-demo {
     display: inline-block;
     padding: 10px 20px;
-    background-color: var(--white-color);
+    background-color: var(--primary-color);
+    color: var(--white-color);
     text-decoration: none;
     border-radius: 5px;
+    transition: 0,3s;
+}
+.btn:hover {
+    background-color: #1d4ed8;
 }
 
 /* Experience */
