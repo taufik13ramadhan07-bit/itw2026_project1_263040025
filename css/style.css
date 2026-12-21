@@ -42,6 +42,7 @@ header {
    display: flex;
    gap: 24px;
    list-style: none;
+   transition: 0.3s;
 }
 
 .menu ul li a {
@@ -199,7 +200,7 @@ header {
 .experience-card {
     background-color: var(--white-color);
     padding: 20px;
-    width: 800px;
+    width: 10px 20px;
     margin: 20px auto;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
@@ -320,6 +321,25 @@ footer {
     .menu ul {
         flex-direction: row;
         flex-wrap: wrap;
+        opacity: 0;
+        transition: 0.3s;
+        transform: 10px;
+
+    }
+
+    label[for=hamburger]{
+        display: block;
+        cursor: pointer;   
+    }
+
+    #hamburger {
+        display: none;
+    }
+
+    #hamburger:checked  ~ .menu ul {
+        display: flex;
+        opacity: 1;
+        transform: 0;
     }
 
     .projects-container {
@@ -334,8 +354,10 @@ footer {
 @media (max-width: 480px){
     .home-container {
         flex-direction: column;
+        align-items: center;
     }
     .projects-container {
         grid-template-columns: 1fr;
     }
 }
+
