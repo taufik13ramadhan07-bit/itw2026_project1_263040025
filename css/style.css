@@ -237,6 +237,11 @@ header {
 }
 
 /* Certificates */
+#certificates h2 {
+    padding: 50px 20px;
+    text-align: center;
+}
+
 .foto-sertifikat img {
     width: 100%;
     max-width: 300px;
@@ -260,6 +265,9 @@ header {
 #contact {
     padding: 50px 20px;
     background-color: var(--secondary-color);
+}
+#contact h2 {
+    text-align: center;
 }
 
 .contact-card {
