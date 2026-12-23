@@ -76,12 +76,14 @@ header {
 
 .home-text {
     text-align: left;
+    animation: FadeIn 1s;
 }
 
 .profile-img img {
     width: 280px;
     margin-left: auto;
     border-radius: 12px;
+    animation: FadeIn 1s;
 }
 
 /* About Me */
@@ -361,3 +363,20 @@ footer {
     }
 }
 
+@keyframes FadeIn {
+    from {
+        opacity: 0;
+    }
+
+
+    to {
+        opacity: 1;
+    }
+}
+
+@media (prefers-reduced-motion:reduce) {
+    * {
+        animation-duration: 0.01ms;
+        transition-duration: 0.01ms;
+    }
+}
