@@ -146,9 +146,12 @@ label[for=hamburger]  {
 }
 
 .skills-list ul li {
-    padding: 8px 16px;
+    padding: 18px 25px;
     background-color: var(--white-color);
-    border-radius: 20px;
+    border-radius: 12px;
+    min-width: 120px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+    transition: 0.3s;
 }
 
 /* Projects */
