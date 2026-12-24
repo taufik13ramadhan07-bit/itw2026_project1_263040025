@@ -214,6 +214,12 @@ label[for=hamburger]  {
     background-color: var(--secondary-color);
 }
 
+.experience-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 80px;
+}
+
 .experience-card {
     background-color: var(--white-color);
     padding: 20px;
@@ -241,6 +247,12 @@ label[for=hamburger]  {
 .experience-desc {
     line-height: 1.8;
     margin-bottom: 15px;
+}
+
+.experience-activities {
+    list-style: none;
+    padding: 0;
+    text-align: center;
 }
 
 .experience-skills {
