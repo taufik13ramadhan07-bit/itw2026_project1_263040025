@@ -143,6 +143,8 @@ label[for=hamburger]  {
     gap: 15px;
     list-style: none;
     padding: 0;
+    cursor: pointer;
+    margin-bottom: 30px;
 }
 
 .skills-list ul li {
@@ -150,7 +152,7 @@ label[for=hamburger]  {
     background-color: var(--white-color);
     border-radius: 12px;
     min-width: 120px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.8);
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
     transition: 0.3s;
 }
 
@@ -215,11 +217,17 @@ label[for=hamburger]  {
 .experience-card {
     background-color: var(--white-color);
     padding: 20px;
-    width: 10px 20px;
+    max-width: 800px;
+    width: 100%;
     margin: 20px auto;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     border: 1px solid #bfdbfe;
+    transition: 0.3 ease;
+}
+
+.experience-card:hover {
+    transform: translateY(-5px);
 }
 
 .experience-header {
