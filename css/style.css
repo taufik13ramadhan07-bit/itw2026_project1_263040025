@@ -63,7 +63,7 @@ label[for=hamburger]  {
 /* Home */
 #home {
     text-align: left;
-    padding: 80px 80px;
+    padding: 180px 180px;
     background: linear-gradient(135deg, #1e40af, #2563eb);
 }
 
@@ -82,12 +82,12 @@ label[for=hamburger]  {
 }
 
 #home h2 {
-    font-size: 40px;
+    font-size: 24px;
     margin-bottom: 10px;
     color: var(--text-color);
 }
 #home h3 {
-    font-size: 40px;
+    font-size: 44px;
     margin-bottom: 10px;
     color: var(--white-color);
 }
@@ -98,17 +98,29 @@ label[for=hamburger]  {
 }
 
 .home-container {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 280px;
+    grid-template-areas: "judul foto" "teks foto";
     align-items: center;
     justify-content: space-between;
     gap: 30px;
     width: 100%;
     box-sizing: border-box;
+    row-gap: 0px;
+}
+
+.home-container h2 {
+    grid-area: judul;
 }
 
 .home-text {
+    grid-area: teks;
     text-align: left;
     animation: FadeIn 1s;
+}
+
+.profile-img {
+    grid-area: foto;
 }
 
 .profile-img img {
@@ -116,12 +128,12 @@ label[for=hamburger]  {
     height: 280px;
     object-fit: cover;
     object-position: center top;
-    margin-left: auto;
     border-radius: 50%;
     box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
     transition: 0.3s;
     animation: FadeIn 1s;
     cursor: pointer;
+    margin-top: 20px;
 }
 
 .profile-img img:hover {
@@ -233,9 +245,9 @@ label[for=hamburger]  {
     color: var(--white-color);
     text-decoration: none;
     border-radius: 5px;
-    transition: 0,3s;
+    transition: 0.3s;
 }
-.btn:hover {
+.btn-demo:hover {
     background-color: #1d4ed8;
 }
 
@@ -261,7 +273,7 @@ label[for=hamburger]  {
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     border: 1px solid #bfdbfe;
-    transition: 0.3 ease;
+    transition: 0.3s ease;
 }
 
 .experience-card:hover {
@@ -321,7 +333,7 @@ label[for=hamburger]  {
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     border: 1px solid #bfdbfe;
-    transition: 0.3 ease;
+    transition: 0.3s ease;
 }
 
 .certificates-image img {
@@ -367,6 +379,7 @@ label[for=hamburger]  {
     width: 100%;
     padding: 12px;
     margin-bottom: 15px;
+    box-sizing: border-box;
 }
 
 #contact textarea {
@@ -374,6 +387,7 @@ label[for=hamburger]  {
     padding: 12px;
     min-height: 120px;
     resize: vertical;
+    box-sizing: border-box;
 }
 
 #contact button {
@@ -386,7 +400,7 @@ label[for=hamburger]  {
 }
 
 #contact button:hover {
-    background-color: var(--background-color);
+    background-color: #1d4ed8;
     transition: 0.3s;
 }
 
@@ -408,6 +422,36 @@ footer {
 
 /* Responsive HP */
 @media (max-width: 768px) {
+    .home-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home-text {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 20px;
+        order: 3;
+    }
+
+    .profile-img img {
+        width: 220px;
+        height: 220px;
+        margin: 20px auto;
+    }
+
+    .profile-img {
+        order: 2;
+    }
+
+    #home h2 {
+        text-align: center;
+        font-size: 24px;
+        margin-bottom: 20px;
+        
+    }
+
     .menu ul {
         display: none;
         flex-direction: column;
