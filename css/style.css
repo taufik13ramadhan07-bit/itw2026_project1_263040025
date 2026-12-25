@@ -144,7 +144,7 @@ label[for=hamburger]  {
 #aboutme {
     text-align: center;
     padding: 60px 40px;
-    background-color: var(--background-color);
+    background-color: var(--text-color);
 }
 
 #aboutme h2 {
@@ -217,7 +217,7 @@ label[for=hamburger]  {
 .project-card {
     background-color: var(--white-color);
     padding: 24px;
-    margin: auto;
+    margin: 0;
     max-width: 1100px;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
@@ -358,6 +358,13 @@ label[for=hamburger]  {
     padding: 60px 40px;
     background-color: var(--secondary-color);
 }
+
+.container-contact {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
 #contact h2 {
     text-align: center;
 }
@@ -368,11 +375,38 @@ label[for=hamburger]  {
 
 #contact form {
     max-width: 600px;
-    margin:0 auto;
+    margin: 0;
     background-color: var(--white-color);
     padding: 25px;
     border-radius: 12px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.contact-social {
+    background: var(--white-color);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: rgba(0, 0, 0, 0.1);
+    max-width: 600px;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.contact-social h3 {
+    text-align: center;
+}
+
+.contact-link {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+.contact-link:hover {
+    color: var(--primary-color);
+}
+
+.conttact-item {
+    margin-bottom: 20px;
 }
 
 #contact input {
@@ -380,6 +414,8 @@ label[for=hamburger]  {
     padding: 12px;
     margin-bottom: 15px;
     box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px, solid, #cbd5e1;
 }
 
 #contact textarea {
@@ -388,6 +424,17 @@ label[for=hamburger]  {
     min-height: 120px;
     resize: vertical;
     box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px, solid, #cbd5e1;
+}
+
+/* Contact Focus */
+#contact input:focus,
+#contact textarea:focus {
+    outline: none;
+    border: 2px solid #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+    transition: 0.3s;
 }
 
 #contact button {
@@ -397,11 +444,13 @@ label[for=hamburger]  {
     border: none;
     border-radius: 5px;
     cursor: pointer;
+    border-radius: 8px;
+    transition: 0.3s;
 }
 
 #contact button:hover {
     background-color: #1d4ed8;
-    transition: 0.3s;
+    transform: scale(1.05);
 }
 
 /* Footer */
@@ -492,6 +541,10 @@ footer {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .experience-container {
+        grid-template-columns: 1fr;
+    }
+
     .experience-card {
         max-width: 100%;
     }
@@ -503,6 +556,15 @@ footer {
         align-items: center;
     }
     .projects-container {
+        grid-template-columns: 1fr;
+    }
+
+    .experience-container {
+        grid-template-columns: 1fr;
+        width: 100%;
+    }
+
+    .certificates-container {
         grid-template-columns: 1fr;
     }
 }
