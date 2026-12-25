@@ -62,17 +62,39 @@ label[for=hamburger]  {
 
 /* Home */
 #home {
-    text-align: center;
+    text-align: left;
     padding: 80px 80px;
+    background: linear-gradient(135deg, #1e40af, #2563eb);
 }
 
-#home h1 {
+.home-button {
+    background: var(--primary-color);
+    color: var(--white-color);
+    border-radius: 8px;
+    padding: 12px 24px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.home-button:hover {
+    background: #3b82f6;
+    transform:scale(1.05);
+}
+
+#home h2 {
     font-size: 40px;
     margin-bottom: 10px;
+    color: var(--text-color);
+}
+#home h3 {
+    font-size: 40px;
+    margin-bottom: 10px;
+    color: var(--white-color);
 }
 
 #home p {
     font-size: 18px;
+    color: var(--white-color);
 }
 
 .home-container {
@@ -91,9 +113,19 @@ label[for=hamburger]  {
 
 .profile-img img {
     width: 280px;
+    height: 280px;
+    object-fit: cover;
+    object-position: center top;
     margin-left: auto;
-    border-radius: 12px;
+    border-radius: 50%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    transition: 0.3s;
     animation: FadeIn 1s;
+    cursor: pointer;
+}
+
+.profile-img img:hover {
+    transform:scale(1.03);
 }
 
 /* About Me */
