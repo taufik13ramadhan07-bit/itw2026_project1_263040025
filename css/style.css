@@ -1,11 +1,11 @@
 /* CSS Project 1 - Portofolio Pribadi */
 :root {
-    --primary-color:#2563eb;
-    --background-color:#f1f5f9;
-    --text-color:#142d5e;
-    --white-color:#ffffff;
-    --secondary-color:#bfdbfe;
-    --font-main:'Arial', sans-serif;
+    --primary-color: #2563eb;
+    --background-color: #f1f5f9;
+    --text-color: #142d5e;
+    --white-color: #ffffff;
+    --secondary-color: #bfdbfe;
+    --font-main: 'Arial', sans-serif;
 }
 
 body {
@@ -40,7 +40,7 @@ header {
     color: var(--white-color);
 }
 
-label[for=hamburger]  {
+label[for=hamburger] {
     display: none;
 }
 
@@ -49,10 +49,10 @@ label[for=hamburger]  {
 }
 
 .menu ul {
-   display: flex;
-   gap: 24px;
-   list-style: none;
-   transition: 0.3s;
+    display: flex;
+    gap: 24px;
+    list-style: none;
+    transition: 0.3s;
 }
 
 .menu ul li a {
@@ -78,7 +78,7 @@ label[for=hamburger]  {
 
 .home-button:hover {
     background: #3b82f6;
-    transform:scale(1.05);
+    transform: scale(1.05);
 }
 
 #home h2 {
@@ -86,7 +86,8 @@ label[for=hamburger]  {
     margin-bottom: 10px;
     color: var(--text-color);
 }
-#home h3 {
+
+#home h1 {
     font-size: 44px;
     margin-bottom: 10px;
     color: var(--white-color);
@@ -137,14 +138,14 @@ label[for=hamburger]  {
 }
 
 .profile-img img:hover {
-    transform:scale(1.03);
+    transform: scale(1.03);
 }
 
 /* About Me */
 #aboutme {
     text-align: center;
     padding: 60px 40px;
-    background-color: var(--text-color);
+    background-color: var(--background-color);
 }
 
 #aboutme h2 {
@@ -207,7 +208,6 @@ label[for=hamburger]  {
     background-color: var(--background-color);
 }
 
-
 .projects-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -247,6 +247,7 @@ label[for=hamburger]  {
     border-radius: 5px;
     transition: 0.3s;
 }
+
 .btn-demo:hover {
     background-color: #1d4ed8;
 }
@@ -324,6 +325,7 @@ label[for=hamburger]  {
     grid-template-columns: repeat(2, 1fr);
     gap: 30px;
 }
+
 .certificates-card {
     background-color: var(--white-color);
     padding: 20px;
@@ -355,102 +357,115 @@ label[for=hamburger]  {
 
 /* Contact */
 #contact {
-    padding: 60px 40px;
-    background-color: var(--secondary-color);
-}
-
-.container-contact {
-    display: flex;
-    gap: 30px;
-    justify-content: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1e40af, #2563eb);
+    color: var(--text-color);
+    scroll-margin-top: 80px;
 }
 
 #contact h2 {
     text-align: center;
+    margin-top: 0;
+    color: #fff;
 }
 
-.contact-card {
-    text-align: center;
-}
-
-#contact form {
-    max-width: 600px;
-    margin: 0;
-    background-color: var(--white-color);
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
-.contact-social {
-    background: var(--white-color);
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: rgba(0, 0, 0, 0.1);
-    max-width: 600px;
+.container-contact {
     display: flex;
-    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 24px;
+    max-width: 700px;
+    margin: 0 auto;
 }
 
-.contact-social h3 {
+.contact-box {
+    padding: 20px;
+    background: var(--white-color);
+    border: 1px solid #bfdbfe;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     text-align: center;
 }
 
-.contact-link {
-    color: var(--text-color);
-    text-decoration: none;
+.contact-box h3 {
+    margin-top: 0;
 }
 
-.contact-link:hover {
-    color: var(--primary-color);
+#contact label {
+    text-align: left;
+    display: block;
+    margin-bottom: 6px;
+    font-weight: bold;
 }
 
-.conttact-item {
-    margin-bottom: 20px;
-}
-
-#contact input {
+#contact input,
+#contact textarea {
     width: 100%;
-    padding: 12px;
-    margin-bottom: 15px;
     box-sizing: border-box;
-    border-radius: 8px;
-    border: 1px, solid, #cbd5e1;
+    padding: 14px;
+    margin-bottom: 16px;
+    background: #fff;
+    color: var(--text-color);
+    border: 2px solid #bfdbfe;
+    border-radius: 12px;
+    font: inherit;
 }
 
 #contact textarea {
-    width: 100%;
-    padding: 12px;
-    min-height: 120px;
+    min-height: 130px;
     resize: vertical;
-    box-sizing: border-box;
-    border-radius: 8px;
-    border: 1px, solid, #cbd5e1;
 }
 
-/* Contact Focus */
 #contact input:focus,
 #contact textarea:focus {
     outline: none;
-    border: 2px solid #2563eb;
-    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
-    transition: 0.3s;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.25);
 }
 
 #contact button {
-    padding: 12px 30px;
-    background-color: var(--primary-color);
-    color: var(--white-color);
+    width: 100%;
+    padding: 18px;
+    background: var(--primary-color);
+    color: #fff;
     border: none;
-    border-radius: 5px;
+    border-radius: 12px;
+    font-size: 18px;
+    font-weight: bold;
     cursor: pointer;
-    border-radius: 8px;
     transition: 0.3s;
 }
 
 #contact button:hover {
-    background-color: #1d4ed8;
-    transform: scale(1.05);
+    background: #1d4ed8;
+}
+
+.contact-social {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+}
+
+.contact-social a {
+    padding: 6px 14px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.badge-email {
+    background: #dbeafe;
+    color: #1d4ed8;
+}
+
+.badge-github {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.badge-instagram {
+    background: #f3e8ff;
+    color: #7e22ce;
 }
 
 /* Footer */
@@ -459,7 +474,7 @@ footer {
     padding: 20px;
     background-color: var(--text-color);
     color: var(--white-color);
-    border-top:  4px solid var(--primary-color);
+    border-top: 4px solid var(--primary-color);
 }
 
 .footer-content {
@@ -467,10 +482,19 @@ footer {
     max-width: 800px;
     margin: 0 auto;
     padding: 10px;
+    margin-bottom: 10px;
+}
+
+.copyright:hover {
+    color: var(--primary-color);
 }
 
 /* Responsive HP */
 @media (max-width: 768px) {
+    #home {
+        padding: 40px 20px;
+    }
+
     .home-container {
         display: flex;
         flex-direction: column;
@@ -498,7 +522,6 @@ footer {
         text-align: center;
         font-size: 24px;
         margin-bottom: 20px;
-        
     }
 
     .menu ul {
@@ -520,7 +543,7 @@ footer {
         color: var(--text-color);
     }
 
-    label[for=hamburger]{
+    label[for=hamburger] {
         display: block;
         cursor: pointer;
         color: var(--white-color);
@@ -531,7 +554,7 @@ footer {
         display: none;
     }
 
-    #hamburger:checked  ~ .menu ul {
+    #hamburger:checked ~ .menu ul {
         display: flex;
         opacity: 1;
         transform: translateY(0);
@@ -548,13 +571,18 @@ footer {
     .experience-card {
         max-width: 100%;
     }
-} 
 
-@media (max-width: 480px){
+    .container-contact {
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 480px) {
     .home-container {
         flex-direction: column;
         align-items: center;
     }
+
     .projects-container {
         grid-template-columns: 1fr;
     }
@@ -573,7 +601,6 @@ footer {
     from {
         opacity: 0;
     }
-
 
     to {
         opacity: 1;

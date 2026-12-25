@@ -38,7 +38,7 @@
          <div class="home-container">
               <h2>WELCOME TO MY PORTFOLIO</h2>
             <div class="home-text">
-                 <h3>Taufik Ramadhan</h3>
+                 <h1>Taufik Ramadhan</h1>
                  <p>Mahasiswa Teknik Informatika</p>
                  <p>Selamat datang di website portofolio saya</p>
                  <a href="#aboutme" class="home-button">About Me</a>
@@ -232,53 +232,45 @@
         <!--8. Contact Section -->
         <section id="contact">
             <h2 class="section-title">Contact</h2>
-            <div class="contact-card">
-                <h3>Hubungi Saya</h3>
-                 <div class="contact-desc">
-                    <p>Jika ingin menghubungi saya, silakan isi menggunakan formulir di bawah.</p>
-                 </div>
-            </div>
 
-                <div class="container-contact">
+            <div class="container-contact">
+                <div class="contact-box">
+                    <h3>Hubungi Saya</h3>
+                    <p class="contact-desc">Punya pertanyaan atau ingin berdiskusi? Silakan kirim pesan melalui formulir berikut.</p>
                     <form>
                         <div class="form-group">
-                            <label for="nama">Nama</label>
-                            <input id="nama" name="nama" type="text" required autocomplete="name">
+                            <label for="nama">Nama Lengkap</label>
+                            <input id="nama" name="nama" type="text" placeholder="Masukkan nama lengkap Anda" required autocomplete="name">
                         </div>
                         <div class="form-group">
-                            <label for="email">Email</label>
-                            <input id="email" name="email" type="email" required autocomplete="email">
+                            <label for="email">Alamat Email</label>
+                            <input id="email" name="email" type="email" placeholder="Masukkan email Anda" required autocomplete="email">
                         </div>
                         <div class="form-group">
                             <label for="pesan">Pesan</label>
-                            <textarea name="pesan" id="pesan" required></textarea>
+                            <textarea name="pesan" id="pesan" placeholder="Tuliskan pesan Anda di sini..." required></textarea>
                         </div>
                         <button type="submit" class="btn">Kirim Pesan</button>
                     </form>
+                </div>
 
+                <div class="contact-box">
+                    <h3>Mari Terhubung!</h3>
+                    <p>Punya pertanyaan, ide, atau ingin bekerja sama? Jangan ragu untuk menghubungi saya melalui media sosial atau formulir di atas.</p>
                     <div class="contact-social">
-                         <h3>Mari Terhubung!</h3>
-                         <p>Punya pertanyaan, ide, atau ingin bekerja sama? Jangan ragu untuk menghubungi saya melalui media sosial atau formulir di atas.</p>
-                        <div class="contact-item">
-                             <span class="contact-label">📧</span>
-                            <a href="mailto:ramadhanataufik13@gmail.com" class="contact-link"> ramadhanataufik13@gmail.com</a>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-label">💻</span>
-                            <a href="https://github.com/taufik13ramadhan07-bit" target="_blank" rel="noopener" class="contact-link">github.com/taufik13ramadhan07-bit</a>
-                        </div>
-                        <div class="contact-item">
-                            <span class="contact-label">📸</span>
-                            <a href="https://instagram.com/taufik.r_013" target="_blank" rel="noopener" class="contact-link">@taufik.r_013</a>
-                        </div>
+                        <a class="badge-email" href="mailto:ramadhanataufik13@gmail.com">Email</a>
+                        <a class="badge-github" href="https://github.com/taufik13ramadhan07-bit" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a class="badge-instagram" href="https://instagram.com/taufik.r_013" target="_blank" rel="noopener noreferrer">Instagram</a>
                     </div>
                 </div>
+            </div>
         </section>
     </main>
     
     <!--9. Footer -->
     <footer>
         <div class="footer-content">
+            <p>Terima kasih telah mengunjungi portofolio saya.</p>
             <p class="copyright">&copy; 2026 Taufik Ramadhan. All Rights Reserved. </p>
         </div>
     </footer>
