@@ -20,11 +20,22 @@ Website ini merupakan portofolio pribadi yang dibuat untuk memperkenalkan diri d
 - Favicon: Dibuat menggunakan ChatGPT.
 
 ## AI Log
-Tanggal| Tool| Untuk apa| Yang saya ambil
-26 Desember 2026| ChatGPT| Membantu pengerjaan website| Masukan dan saran
-26 Desember 2026| ChatGPT| Membuat favicon| Hasil desain favicon
-27 Desember 2026| ChatGPT| Mengembangkan tampilan website| Ide fitur dan tampilan
-28 Desember 2026| ChatGPT| Memeriksa website| Saran perbaikan
+1.Tanggal: 26 Desember 2026
+Tool: ChatGPT
+Untuk: Membantu memeriksa dan memperbaiki tampilan website portofolio.
+Yang diambil: Saran perbaikan HTML dan CSS.
+2.Tanggal: 26 Desember 2026
+Tool: ChatGPT
+Untuk: Membuat favicon website.
+Yang diambil: Desain favicon yang digunakan pada website.
+3.Tanggal: 27 Desember 2026
+Tool: ChatGPT
+Untuk: Mengembangkan fitur pada website.
+Yang diambil: Ide dan panduan pembuatan Tabs, Lightbox, dan Hover Effect.
+4.Tanggal: 28 Desember 2026
+Tool: ChatGPT
+Untuk: Memeriksa hasil website dan README.
+Yang diambil: Saran perbaikan dan penyusunan dokumentasi.
 
 ## Bonus yang Diklaim
 1. CSS-only Tabs – Digunakan pada bagian Skills untuk menampilkan Technical Skills dan Soft Skills. Lokasi: "index.html" bagian Skills dan "css/style.css" bagian Tab Skills.
