@@ -260,7 +260,7 @@ section {
 .projects-container {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+    gap: 30px;
 }
 
 .project-card {
@@ -706,7 +706,7 @@ footer {
     #certificates {
         padding: 30px 12px;
     }
-    
+
     .certificates-container {
         grid-template-columns: 1fr;
     }
