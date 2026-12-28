@@ -24,14 +24,17 @@ Website ini merupakan portofolio pribadi yang dibuat untuk memperkenalkan diri d
 Tool: ChatGPT
 Untuk: Membantu memeriksa dan memperbaiki tampilan website portofolio.
 Yang diambil: Saran perbaikan HTML dan CSS.
+
 2.Tanggal: 26 Desember 2026
 Tool: ChatGPT
 Untuk: Membuat favicon website.
 Yang diambil: Desain favicon yang digunakan pada website.
+
 3.Tanggal: 27 Desember 2026
 Tool: ChatGPT
 Untuk: Mengembangkan fitur pada website.
 Yang diambil: Ide dan panduan pembuatan Tabs, Lightbox, dan Hover Effect.
+
 4.Tanggal: 28 Desember 2026
 Tool: ChatGPT
 Untuk: Memeriksa hasil website dan README.
