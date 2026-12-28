@@ -267,11 +267,12 @@ section {
     background-color: var(--white-color);
     padding: 24px;
     margin: 0;
-    max-width: 1100px;
+    width: 100%;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     transition: 0.3s ease;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-sizing: border-box;
 }
 
 .project-card:hover {
@@ -373,12 +374,13 @@ section {
     background-color: var(--white-color);
     padding: 20px;
     max-width: 600px;
-    width: auto;
+    width: 100%;
     margin: 0;
     border-radius: 15px;
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
     border: 1px solid #bfdbfe;
     transition: 0.3s ease;
+    box-sizing: border-box;
 }
 
 .certificates-card:hover {
@@ -653,8 +655,16 @@ footer {
         transform: translateY(0);
     }
 
+    #projects {
+        padding: 40px 20px;
+    }
+
     .projects-container {
         grid-template-columns: 1fr;
+    }
+
+    #certificates {
+        padding: 40px 20px;
     }
 
     .certificates-container {
@@ -680,6 +690,10 @@ footer {
         align-items: center;
     }
 
+    #projects {
+        padding: 30px 12px;
+    }
+
     .projects-container {
         grid-template-columns: 1fr;
     }
@@ -688,7 +702,11 @@ footer {
         grid-template-columns: 1fr;
         width: 100%;
     }
-
+    
+    #certificates {
+        padding: 30px 12px;
+    }
+    
     .certificates-container {
         grid-template-columns: 1fr;
     }
