@@ -59,46 +59,53 @@
         </section>
 
         <!--4. Skills Section -->
-        <section id="skills">
+<section id="skills">
+    <h2>Skills</h2>
+    <div class="skills-content">
+        <p>Saya memiliki berbagai keterampilan teknis dan nonteknis yang saya kembangkan melalui kegiatan perkuliahan, pembelajaran mandiri, dan praktik kerja lapangan.</p>
+    </div>
 
-            <!--Skills-->
-            <h2>Skills</h2>
-            <div class="skills-content">
-                <p>Saya memiliki berbagai keterampilan teknis dan nonteknis yang saya kembangkan melalui kegiatan perkuliahan, pembelajaran mandiri, dan praktik kerja lapangan.</p>
-            </div>
+    <!-- Tab Skills -->
+    <div class="skills-tabs">
+        <input type="radio" name="skill-tab" id="tab-technical" checked>
+        <label for="tab-technical">Technical Skills</label>
 
-            <!--1.Technical Skills-->
+        <input type="radio" name="skill-tab" id="tab-soft">
+        <label for="tab-soft">Soft Skills</label>
+
+        <!-- 1. Technical Skills -->
+        <div class="tab-content technical-content">
             <h3>Technical Skills</h3>
-           <div class="skills-list">
-             <ul>
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>Hardware</li>
-                <li>WordPress</li>
-                <li>VirtualBox</li>
-                <li>MikroTik</li>
-                <li>DHCP</li>
-                <li>Instalasi Windows</li>
-                <li>Linux/Debian</li>
-             </ul>
-           </div>
-
-           <!--2.Soft Skills-->
-            <div class="skills-card">
-                <div class="skills-header">
-                <h3>Soft Skills</h3>
-                </div>
-                <div class="skills-list">
-                    <ul>
-                        <li>Entrepreneurship</li>
-                        <li>Teamwork</li>
-                        <li>Communication</li>
-                        <li>Leadership</li>
-                        <li>Problem Solving</li>
-                    </ul>
-                </div>
+            <div class="skills-list">
+                <ul>
+                    <li>HTML</li>
+                    <li>CSS</li>
+                    <li>Hardware</li>
+                    <li>WordPress</li>
+                    <li>VirtualBox</li>
+                    <li>MikroTik</li>
+                    <li>DHCP</li>
+                    <li>Instalasi Windows</li>
+                    <li>Linux/Debian</li>
+                </ul>
             </div>
-        </section>
+        </div>
+
+        <!-- 2. Soft Skills -->
+        <div class="tab-content soft-content">
+            <h3>Soft Skills</h3>
+            <div class="skills-list">
+                <ul>
+                    <li>Entrepreneurship</li>
+                    <li>Teamwork</li>
+                    <li>Communication</li>
+                    <li>Leadership</li>
+                    <li>Problem Solving</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
 
         <!--5. Projects Section -->
         <section id="projects">
@@ -195,7 +202,9 @@
                     <!--1.Sertifikat Uji Kompetensi Kelas X -->
                  <h3 class="certificates-title">Sertifikat Uji Kompetensi Kelas X</h3>
                  <div class="certificates-image">
-                    <img src="img/sertifikat-x.jpg" alt="Sertifikat Uji Kompetensi Kelas X">
+                    <a href="#lightbox-x">
+                        <img src="img/sertifikat-x.jpg" alt="Sertifikat Uji Kompetensi Kelas X">
+                    </a>
                  </div>
                  <p class="certificates-desc">Sertifikat ini merupakan bukti telah mengikuti Ujian Kompetensi kelas X sebagai bagian dari penilaian kemampuan dan keterampilan</p>
                 </div>
@@ -204,7 +213,9 @@
                  <!--2.Sertifikat Uji Kompetensi Kelas XI-->
                  <h3 class="certificates-title">Sertifikat Uji Kompetensi Kelas XI</h3>
                  <div class="certificates-image">
-                    <img src="img/sertifikat-xi.jpg" alt="Sertifikat Uji Kompetensi Kelas XI">
+                    <a href="#lightbox-xi">
+                        <img src="img/sertifikat-xi.jpg" alt="Sertifikat Uji Kompetensi Kelas XI">
+                    </a>
                  </div>
                  <p class="certificates-desc">Sertifikat ini merupakan bukti telah mengikuti Ujian Kompetensi kelas XI untuk mengukur pemahaman dan kemampuan sesuai bidang keahlian.</p>
                  </div>
@@ -213,7 +224,9 @@
                  <!--3.Sertifikat Uji Kompetensi Kelas XII Melsa -->
                  <h3 class="certificates-title">Sertifikat Uji Kompetensi Kelas XII Melsa</h3>
                  <div class="certificates-image">
-                    <img src="img/sertifikat-melsa.jpg" alt="Sertifikat Uji Kompetensi Kelas XII Melsa">
+                    <a href="#lightbox-melsa">
+                        <img src="img/sertifikat-melsa.jpg" alt="Sertifikat Uji Kompetensi Kelas XII Melsa">
+                    </a>
                  </div>
                  <p class="certificates-desc">Sertifikat ini merupakan bukti telah mengikuti Ujian Kompetensi kelas XII Melsa sebagai evaluasi kompetensi dan kesiapan menghadapi dunia kerja.</p>
                  </div>
@@ -222,10 +235,33 @@
                  <!--4.Sertifikat Praktik Kerja Lapangan (PKL) -->
                  <h3 class="certificates-title">Sertifikat Praktik Kerja Lapangan (PKL)</h3>
                  <div class="certificates-image">
-                    <img src="img/sertifikat-pkl.jpg" alt="Sertifikat Praktik Kerja Lapangan (PKL)">
+                    <a href="#lightbox-pkl">
+                        <img src="img/sertifikat-pkl.jpg" alt="Sertifikat Praktik Kerja Lapangan (PKL)">
+                    </a>
                  </div>
                  <p class="certificates-desc">Sertifikat ini diberikan sebagai bukti telah menyelesaikan kegiatan Praktik Kerja Lapangan (PKL) untuk memperoleh pengalaman dan keterampilan di dunia kerja.</p>
                 </div>
+            </div>
+            <!-- Lightbox Sertifikat -->
+            <div id="lightbox-x" class="lightbox">
+                <a href="#certificates">
+                    <img src="img/sertifikat-x.jpg" alt="Sertifikat Kelas X">
+                </a>
+            </div>
+            <div id="lightbox-xi" class="lightbox">
+                <a href="#certificates">
+                    <img src="img/sertifikat-xi.jpg" alt="Sertifikat Kelas XI">
+                </a>
+            </div>
+            <div id="lightbox-melsa" class="lightbox">
+                <a href="#certificates">
+                    <img src="img/sertifikat-melsa.jpg" alt="Sertifikat Kelas XII Melsa">
+                </a>
+            </div>
+            <div id="lightbox-pkl" class="lightbox">
+                <a href="#certificates">
+                    <img src="img/sertifikat-pkl.jpg" alt="Sertifikat PKL">
+                </a>
             </div>
         </section>
 
