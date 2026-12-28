@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -12,10 +12,10 @@
 
     <header>
         <!--1. Navigation Bar -->
-        <nav> 
+        <nav aria-label="Navigasi utama"> 
             <div class="nav-container">
                 <div class="logo">Taufik Ramadhan</div>
-                <input type="checkbox" id="hamburger">
+                <input type="checkbox" id="hamburger" aria-label="Buka menu">
                 <label for="hamburger">☰</label>
                 <div class="menu">
                     <ul>
@@ -36,9 +36,9 @@
         <!--2. Home Section -->
         <section id="home">
          <div class="home-container">
-              <h2>WELCOME TO MY PORTFOLIO</h2>
+              <h1>Taufik Ramadhan</h1>
             <div class="home-text">
-                 <h1>Taufik Ramadhan</h1>
+                 <h2>WELCOME TO MY PORTFOLIO</h2>
                  <p>Mahasiswa Teknik Informatika</p>
                  <p>Selamat datang di website portofolio saya</p>
                  <a href="#aboutme" class="home-button">About Me</a>
@@ -61,7 +61,7 @@
         <!--4. Skills Section -->
         <section id="skills">
 
-            <!--1.Technical Skills-->
+            <!--Skills-->
             <h2>Skills</h2>
             <div class="skills-content">
                 <p>Saya memiliki berbagai keterampilan teknis dan nonteknis yang saya kembangkan melalui kegiatan perkuliahan, pembelajaran mandiri, dan praktik kerja lapangan.</p>
@@ -75,7 +75,7 @@
                 <li>CSS</li>
                 <li>Hardware</li>
                 <li>WordPress</li>
-                <li>VirtualBOX</li>
+                <li>VirtualBox</li>
                 <li>MikroTik</li>
                 <li>DHCP</li>
                 <li>Instalasi Windows</li>
@@ -104,15 +104,15 @@
         <section id="projects">
             <h2>Projects</h2>
 
-            <!--1. Membuat Website Profil Pribadi Wordpress-->
+            <!--1. Membuat Website Profil Pribadi WordPress-->
             <div class="projects-container">
                 <div class="project-card">
                 <div class="projects-img">
                 <img src="img/projects-1.jpg" alt="Membuat Profil Pribadi WordPress">
             </div>
             <div class="projects-content">
-                <h3>Website Profil Pribadi Wordpress</h3>
-                <p> Profil pribadi yang dibuat menggunakan Wordpress untuk memperkenalkan diri dan latar belakang pendidikan.</p>
+                <h3>Website Profil Pribadi WordPress</h3>
+                <p> Profil pribadi yang dibuat menggunakan WordPress untuk memperkenalkan diri dan latar belakang pendidikan.</p>
             </div>
             <div class="links-projects">
                 <a href="https://taufik723.wordpress.com/" class="btn-demo" target="_blank" rel="noopener noreferrer">Lihat Project</a>
@@ -129,7 +129,7 @@
              <p>Website festival musik yang menampilkan informasi acara, jadwal kegiatan, lineup artist, tiket, dan galeri festival.</p>
              </div>
              <div class="links-projects">
-                <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/07-studi-kasus-1" class="btn-demo" target="_blank" rel="noopener noreferrer">Lihat Website</a>
+                <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/07-studi-kasus-1" class="btn-demo" target="_blank" rel="noopener noreferrer">Lihat Kode</a>
              </div>
              </div>
 
@@ -143,7 +143,7 @@
                 <p>Website profil musisi Hindia yang menampilkan informasi tentang musisi, foto profil, dan genre musik.</p>
              </div>
              <div class="links-projects">
-                <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/12-studi-kasus-2" class="btn-demo" target="_blank" rel="noopener noreferrer">Lihat Website</a>
+                <a href="https://github.com/taufik13ramadhan07-bit/itw2026_263040025/tree/main/wpubelajarweb/12-studi-kasus-2" class="btn-demo" target="_blank" rel="noopener noreferrer">Lihat Kode</a>
              </div>
              </div>
             </div>
@@ -159,10 +159,10 @@
                     <h3>Organisasi Siswa Intra Sekolah (OSIS)</h3>
                     <span class="experience-place">SMK Merdeka Bandung</span>
                     <span class="experience-date">Kelas 10-12</span>
+                </div>
                     <p class="experience-desc">
                         Selama menjadi anggota OSIS di SMK Merdeka Bandung, saya aktif berpartisipasi dalam berbagai kegiatan dan acara sekolah. Pengalaman ini membantu saya belajar bekerja sama dalam tim, berkomunikasi, bertanggung jawab, serta berkontribusi dalam kegiatan organisasi.
                     </p>
-                </div>
             </div>
 
             <!--2.PKL-->
@@ -192,7 +192,7 @@
 
             <div class="certificates-container">
                 <div class="certificates-card">
-                    <!--1.Setifikat Uji Kompetensi Kelas X -->
+                    <!--1.Sertifikat Uji Kompetensi Kelas X -->
                  <h3 class="certificates-title">Sertifikat Uji Kompetensi Kelas X</h3>
                  <div class="certificates-image">
                     <img src="img/sertifikat-x.jpg" alt="Sertifikat Uji Kompetensi Kelas X">
@@ -237,7 +237,7 @@
                 <div class="contact-box">
                     <h3>Hubungi Saya</h3>
                     <p class="contact-desc">Punya pertanyaan atau ingin berdiskusi? Silakan kirim pesan melalui formulir berikut.</p>
-                    <form>
+                    <form action="https://formspree.io/f/xrpkrkeq" method="POST">
                         <div class="form-group">
                             <label for="nama">Nama Lengkap</label>
                             <input id="nama" name="nama" type="text" placeholder="Masukkan nama lengkap Anda" required autocomplete="name">
